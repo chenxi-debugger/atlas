@@ -1,0 +1,14 @@
+# virtual environment
+.venv/
+
+# secrets — NEVER commit these
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# notebooks checkpoints / OS files
+.ipynb_checkpoints/
+.DS_Store
